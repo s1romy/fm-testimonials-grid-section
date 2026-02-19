@@ -25,8 +25,8 @@ This is a solution to the [Testimonial grid section challenge on Frontend Mentor
 
 ### Links
 
-- Solution URL: [Frontend Mentor](https://addlinklater.com)
-- Live Site URL: [GitHub Pages](https://addlinklater.com)
+- Solution URL: [Frontend Mentor](https://www.frontendmentor.io/solutions/testimonials-grid-section-ys1SDyAGeM)
+- Live Site URL: [GitHub Pages](https://s1romy.github.io/fm-testimonials-grid-section/)
 
 ## My process
 
